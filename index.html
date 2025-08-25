@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Password generator — demo</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <div style="flex:1">
+        <h1 class="title">Generate a <span class="accent">random password</span></h1>
+        <p class="subtitle">Never use an insecure password again.</p>
+
+        <div class="cta-row">
+          <label for="passwordLength">Length</label>
+          <div class="length-control" role="group" aria-label="Password length">
+            <button type="button" class="step-btn" id="decrement" aria-label="Decrease length">−</button>
+            <input id="passwordLength" type="text" inputmode="numeric" pattern="[0-9]*" value="16" aria-live="polite">
+            <button type="button" class="step-btn" id="increment" aria-label="Increase length">+</button>
+          </div>
+          <button class="btn" onclick="generatePassword()">Generate passwords</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <section class="password-grid" aria-label="Generated passwords">
+      <div id="password1" class="pw-box">click Generate button</div>
+      <div id="password2" class="pw-box">click Generate button</div>
+    </section>
+    <script src="index.js"></script>
+</main>
+</body>
+</html>
